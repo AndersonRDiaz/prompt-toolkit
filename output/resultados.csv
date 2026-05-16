@@ -1,0 +1,18 @@
+tarefa,tecnica,input,esperado,resposta,tokens_prompt,tokens_resposta,tempo_ms,acuracia
+classificacao_sentimento,zero_shot,"Produto excelente, chegou rápido.",POSITIVO,POSITIVO,120,5,520.0,1
+classificacao_sentimento,few_shot,"Produto excelente, chegou rápido.",POSITIVO,POSITIVO,220,5,650.0,1
+classificacao_sentimento,chain_of_thought,"Produto excelente, chegou rápido.",POSITIVO,Analise: 1. Elogio ao produto ('excelente') e à entrega ('rápido'). Conclusão: POSITIVO,250,22,800.0,1
+classificacao_sentimento,role_prompting,"Produto excelente, chegou rápido.",POSITIVO,POSITIVO,200,5,700.0,1
+extracao_dados,zero_shot,Notebook Dell R$3500 tela quebrada,"{""produto"":""Notebook Dell""}",O produto é um notebook da marca Dell que custou 3500 reais.,140,18,580.0,0
+extracao_dados,few_shot,Notebook Dell R$3500 tela quebrada,"{""produto"":""Notebook Dell""}","{""produto"":""Notebook Dell""}",280,15,690.0,1
+extracao_dados,chain_of_thought,Notebook Dell R$3500 tela quebrada,"{""produto"":""Notebook Dell""}","Passo 1: Identificar o produto -> Notebook Dell. Resposta: {""produto"":""Notebook Dell""}",310,25,890.0,1
+extracao_dados,role_prompting,Notebook Dell R$3500 tela quebrada,"{""produto"":""Notebook Dell""}","{""produto"":""Notebook Dell""}",230,15,750.0,1
+sumarizacao_reviews,zero_shot,Bom preço mas qualidade média.,Retorne resumo em bullet points.,O cliente achou o preço bom porém a qualidade ficou na média.,135,20,610.0,0
+sumarizacao_reviews,few_shot,Bom preço mas qualidade média.,Retorne resumo em bullet points.,"* Preço vantajoso
+* Qualidade mediana",265,15,710.0,1
+sumarizacao_reviews,chain_of_thought,Bom preço mas qualidade média.,Retorne resumo em bullet points.,"Análise: Pontuar prós e contras.
+Resumo:
+* Custo-benefício aceitável
+* Qualidade regular",295,22,910.0,1
+sumarizacao_reviews,role_prompting,Bom preço mas qualidade média.,Retorne resumo em bullet points.,"* Preço positivo
+* Qualidade regular",215,14,760.0,1
